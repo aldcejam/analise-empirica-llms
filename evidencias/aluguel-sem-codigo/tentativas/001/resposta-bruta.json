@@ -1,0 +1,1 @@
+{"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8sm50mke7srh8fgdh9wgdwy` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2175, Requested 6808. Please try again in 7.3725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}

@@ -1,0 +1,45 @@
+{
+  "perfil": "poquer-sem-codigo",
+  "tentativa": 1,
+  "inicio_utc": "2026-12-01T20:34:05.593231+00:00",
+  "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+  "requisicao_sha256": "c9d799a2d99dbe85ce95861e6b0a9340f0d490706e5d0c9b04b3cc487172034d",
+  "cabecalhos_requisicao": {
+    "Content-Type": "application/json",
+    "User-Agent": "analise-empirica-testes-llms/1.0"
+  },
+  "evidencia": "poquer-sem-codigo/tentativas/001",
+  "http": 200,
+  "cabecalhos": {
+    "date": "Tue, 01 Dec 2026 20:34:43 GMT",
+    "content-type": "application/json",
+    "x-ratelimit-limit-requests": "1000",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "993",
+    "x-ratelimit-remaining-tokens": "680",
+    "x-ratelimit-reset-requests": "10m4.8s",
+    "x-ratelimit-reset-tokens": "54.9s",
+    "x-request-id": "req_01m8sn211qew3ty0w4xndv532m"
+  },
+  "credencial_omitida": false,
+  "resposta_sha256": "af30e6044ee64b3481817ffa1ea9ce1dadf688a37cee6de7e713f79fcd017a05",
+  "id_resposta": "chatcmpl-2d8afd48-11e4-4188-a3ff-48d7f578e2ed",
+  "modelo_retornado": "openai/gpt-oss-120b",
+  "system_fingerprint": "fp_27194a498a",
+  "uso": {
+    "queue_time": 0.314504306,
+    "prompt_tokens": 2757,
+    "prompt_time": 0.148746638,
+    "completion_tokens": 2718,
+    "completion_time": 5.596891194,
+    "total_tokens": 5475,
+    "total_time": 5.745637832,
+    "completion_tokens_details": {
+      "reasoning_tokens": 81
+    }
+  },
+  "motivo_termino": "stop",
+  "estado": "ok",
+  "fim_utc": "2026-12-01T20:34:43.368826+00:00",
+  "duracao_s": 37.775
+}
