@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.com.aluguelcarros.SuiteSemEspecificacao
+-------------------------------------------------------------------------------
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.170 s -- in br.com.aluguelcarros.SuiteSemEspecificacao

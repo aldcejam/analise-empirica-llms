@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.com.poquer.SuiteCompleta$Classification
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.108 s -- in br.com.poquer.SuiteCompleta$Classification

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.com.aluguelcarros.SuiteSemCodigo
+-------------------------------------------------------------------------------
+Tests run: 27, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 0.175 s -- in br.com.aluguelcarros.SuiteSemCodigo
