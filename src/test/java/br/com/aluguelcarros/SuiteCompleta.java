@@ -1,5 +1,7 @@
 package br.com.aluguelcarros;
 
+import org.junit.jupiter.api.Disabled;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.math.BigDecimal;
@@ -264,6 +266,7 @@ class SuiteCompleta {
 
         @Test
         @DisplayName("4 horas ou mais cobra diária inteira")
+        @Disabled("Exclusão do grupo: Oráculo incorreto: aplicou 5% de desconto a 2 diárias, faixa sem desconto (1–2). 360 + 180 de atraso integral = 540,00.")
         void atrasoIntegral() {
             BigDecimal total = calculadora.calcularCustoLocacao(CategoriaVeiculo.INTERMEDIARIO, NivelCliente.COMUM, 2, 0, 5,
                     TipoSeguro.SEM_SEGURO, false);

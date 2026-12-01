@@ -1,5 +1,7 @@
 package br.com.aluguelcarros;
 
+import org.junit.jupiter.api.Disabled;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.math.BigDecimal;
@@ -122,6 +124,7 @@ class SuiteSemAnalise {
     class Quilometragem {
 
         @Test
+        @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 540 × 0,95 = 513,00.")
         void semCustoQuandoDentroDaFranquia() {
             // 3 diárias => franquia 300 km, usar 250 km
             BigDecimal esperado = new BigDecimal("540.00"); // 3*180 sem desconto
@@ -146,6 +149,7 @@ class SuiteSemAnalise {
         }
 
         @Test
+        @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 480 × 0,95 + 600 = 1056,00.")
         void tarifa1_50AcimaDe300Excedente() {
             // 4 diárias ECONOMICO =480, franquia 400 km, rodou 800 km =>400 km *1.50 =600
             BigDecimal esperado = new BigDecimal("1080.00");
@@ -174,6 +178,7 @@ class SuiteSemAnalise {
         }
 
         @Test
+        @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 840 × 0,95 + 135 = 933,00.")
         void seguroCompletoCustoPorDiaria() {
             // 3 diárias SUV =840 + 3*45=135 =>975
             BigDecimal esperado = new BigDecimal("975.00");
@@ -195,6 +200,7 @@ class SuiteSemAnalise {
         }
 
         @Test
+        @Disabled("Exclusão do grupo: Oráculo incorreto: o atraso de 2–3 h cobra 20% da diária sem desconto por hora; 2 h → 2 × 36 = R$ 72. 180 + 72 = 252,00 (o nome do teste cita a regra, mas o cálculo não).")
         void atraso2HorasCusto20PorcentoPorHora() {
             // 1 diária INTERMEDIARIO =180, 20%*2 =36
             BigDecimal esperado = new BigDecimal("216.00");

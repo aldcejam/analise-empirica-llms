@@ -1,5 +1,7 @@
 package br.com.academico;
 
+import org.junit.jupiter.api.Disabled;
+
 import br.com.academico.ConsolidacaoParcial;
 import br.com.academico.SituacaoAcademica;
 import org.junit.jupiter.api.DisplayName;
@@ -175,6 +177,7 @@ class SuiteSemEspecificacao {
 
         @Test
         @DisplayName("Média antes do arredondamento 2,95 → 3,0 (igual a 3) → REPF/REP")
+        @Disabled("Exclusão do grupo: Oráculo incorreto: notas 2.95 → 3.0, média 3.0 (não < 3) e frequência 70% → REPF. O próprio comentário do teste aponta a regra correta.")
         void mediaArredondaParaCimaIgualTres() {
             SituacaoAcademica s = ConsolidacaoParcial.consolidarParcialmente(2.95f, 2.95f, 2.95f, 70);
             assertEquals(SituacaoAcademica.REMF, s); // ainda <3? média arredondada =3.0, mas frequência <75 → REPF? Wait rule: media>=3 and freq<75 => REPF

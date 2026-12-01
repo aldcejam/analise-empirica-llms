@@ -1,5 +1,7 @@
 package br.com.poquer;
 
+import org.junit.jupiter.api.Disabled;
+
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
@@ -169,6 +171,7 @@ class SuiteSemAnalise {
 
         @Test
         @DisplayName("Elemento nulo nas listas lança NullPointerException")
+        @Disabled("Exclusão do grupo: Erro de construção do teste: List.of rejeita null ao montar a entrada, antes de chamar o construtor de Mao. A regra de elemento nulo não é exercitada.")
         void elementoNulo() {
             List<ValorCarta> valores = List.of(ValorCarta.AS, null, ValorCarta.TRES,
                     ValorCarta.QUATRO, ValorCarta.CINCO);

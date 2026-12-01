@@ -1,5 +1,7 @@
 package br.com.aluguelcarros;
 
+import org.junit.jupiter.api.Disabled;
+
 import br.com.aluguelcarros.CalculadoraCustoLocacao;
 import br.com.aluguelcarros.CategoriaVeiculo;
 import br.com.aluguelcarros.NivelCliente;
@@ -192,6 +194,7 @@ class SuiteSemEspecificacao {
 
     @Test
     @DisplayName("Seguro completo")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 540 × 0,95 + 135 = 648,00.")
     void fullInsuranceCost() {
         BigDecimal total = calc.calcularCustoLocacao(CategoriaVeiculo.INTERMEDIARIO, NivelCliente.COMUM,
                 3, 0, 0, TipoSeguro.COMPLETO, false);
@@ -255,6 +258,7 @@ class SuiteSemEspecificacao {
 
     @Test
     @DisplayName("Resultado tem escala 2 e arredondamento HALF_UP")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: valor sem relação com as regras. ECONOMICO, PRATA, 7 diárias: 840 × 0,90 × 0,95 = 718,20.")
     void resultScaleAndRounding() {
         // Cria situação que gera fração de centavo
         BigDecimal total = calc.calcularCustoLocacao(CategoriaVeiculo.ECONOMICO, NivelCliente.PRATA,

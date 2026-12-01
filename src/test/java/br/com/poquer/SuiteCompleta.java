@@ -1,5 +1,7 @@
 package br.com.poquer;
 
+import org.junit.jupiter.api.Disabled;
+
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
@@ -168,6 +170,7 @@ class SuiteCompleta {
         }
 
         @Test
+        @Disabled("Exclusão do grupo: Oráculo incorreto: CINCO, AS, DEZ, VALETE, DAMA do mesmo naipe não formam sequência (falta REI); a especificação classifica como CINCO_DO_MESMO_NAIPE.")
         void ordemArbitrariaMantemClassificacao() {
             List<ValorCarta> valores = List.of(ValorCarta.CINCO, ValorCarta.AS, ValorCarta.DEZ, ValorCarta.VALETE, ValorCarta.DAMA);
             List<Naipe> naipes = List.of(Naipe.ESPADAS, Naipe.ESPADAS, Naipe.ESPADAS, Naipe.ESPADAS, Naipe.ESPADAS);

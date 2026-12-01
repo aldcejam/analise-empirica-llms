@@ -1,5 +1,7 @@
 package br.com.aluguelcarros;
 
+import org.junit.jupiter.api.Disabled;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.math.BigDecimal;
@@ -61,6 +63,7 @@ class SuiteSemCodigo {
 
     @Test
     @DisplayName("Desconto 0% para 1-2 diárias")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: o teste usa 2 diárias e espera o valor de 1 diária. 2 × 120 = 240,00.")
     void descontoDuracaoZero() {
         BigDecimal esperado = new BigDecimal("120.00"); // ECONOMICO 120 *1
         assertEquals(esperado, calc.calcularCustoLocacao(CategoriaVeiculo.ECONOMICO, NivelCliente.COMUM,
@@ -98,6 +101,7 @@ class SuiteSemCodigo {
 
     @Test
     @DisplayName("Cliente PRATA sem atraso e <7 diárias → sem desconto fidelidade")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 600 × 0,95 = 570,00.")
     void fidelidadePrataSemDesconto() {
         // 5 diárias ECONOMICO = 600, sem desconto fidelidade
         BigDecimal esperado = new BigDecimal("600.00");
@@ -116,6 +120,7 @@ class SuiteSemCodigo {
 
     @Test
     @DisplayName("Cliente OURO sem atraso e <5 diárias → sem desconto fidelidade")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: omitiu o desconto por duração de 5% para 3–6 diárias previsto na especificação. 720 × 0,95 = 684,00.")
     void fidelidadeOuroSemDesconto() {
         // 4 diárias INTERMEDIARIO = 720
         BigDecimal esperado = new BigDecimal("720.00");
@@ -212,6 +217,7 @@ class SuiteSemCodigo {
 
     @Test
     @DisplayName("Atraso 2-3h → 20% da diária sem desconto")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: o atraso de 2–3 h cobra 20% da diária sem desconto por hora; 2 h → R$ 48. 120 + 48 = 168,00.")
     void atrasoParcial() {
         // 1 diária ECONOMICO =120, 20% =24 → total 144
         BigDecimal esperado = new BigDecimal("144.00");
@@ -232,6 +238,7 @@ class SuiteSemCodigo {
 
     @Test
     @DisplayName("Combinação completa: SUV, OURO, 10 diárias, 1200 km, 3h atraso, COMPLETO, sem atraso anterior")
+    @Disabled("Exclusão do grupo: Oráculo incorreto: o atraso de 2–3 h cobra 20% da diária sem desconto por hora; 3 h → 3 × 56 = R$ 168. 2268 + 450 + 200 + 168 = 3086,00.")
     void combinacaoCompleta() {
         // Base diárias: 10*280 = 2800
         // Desconto duração (7-14) 10% → 2520
